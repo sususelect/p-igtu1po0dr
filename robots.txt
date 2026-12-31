@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pocheon-ginseng.vercel.app/sitemap.xml
